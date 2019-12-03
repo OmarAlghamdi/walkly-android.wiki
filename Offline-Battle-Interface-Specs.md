@@ -43,6 +43,9 @@ The player model handles rewards (item or equipment) and points
 enemyLevel: `Int`
   - returns: reward for defeating enemy <br> 
 reward: `Item/Equipment` 
+- `getProgress() : progress`
+  - returns: progress of the player (level and point in the level) <br>
+progress: Progress(level: Long, progress: Long)
 
 ## Battle Activity
 The battle activity's viewModel has to provide the activity's model with the following
