@@ -12,7 +12,7 @@ This document describe the interfaces has to be implemented in order to allow us
 The enemy model generates the random enemies shown on the map viewModel
 
 It has to implement the following:
-- `getRandomEnemies(location) : enemies`
+- `generateRandomEnemies(location) : enemies`
   - params: player's current location <br>
 latitude: `Double` <br>
 longitude: `Double` <br>
