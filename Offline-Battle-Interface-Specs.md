@@ -45,7 +45,7 @@ enemyLevel: `Int`
 reward: `Item/Equipment` 
 - `getProgress() : progress`
   - returns: progress of the player (level and point in the level) <br>
-progress: Progress(level: Long, progress: Long)
+progress: `Progress(level: Long, progress: Long)`
 
 ## Battle Activity
 The battle activity's viewModel has to provide the activity's model with the following
